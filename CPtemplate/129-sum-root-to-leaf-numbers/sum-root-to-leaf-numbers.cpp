@@ -24,7 +24,7 @@ class Solution {
         int leftSum = sum(root->left, curSum*10 + root->val);
         int rightSum = sum(root->right, curSum*10 + root->val);
 
-        cout<<root->val<<' '<<leftSum+rightSum<<endl;
+        // cout<<root->val<<' '<<leftSum+rightSum<<endl;
 
         return leftSum + rightSum;
     }
