@@ -20,13 +20,9 @@ class Solution {
          if(isLeaf(root)){
             return curSum*10 + root->val;
         }
-        
-        int leftSum = sum(root->left, curSum*10 + root->val);
-        int rightSum = sum(root->right, curSum*10 + root->val);
 
-        // cout<<root->val<<' '<<leftSum+rightSum<<endl;
-
-        return leftSum + rightSum;
+        return sum(root->left, curSum*10 + root->val) + 
+                sum(root->right, curSum*10 + root->val);
     }
 
 
